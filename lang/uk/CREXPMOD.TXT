@@ -1,0 +1,65 @@
+Creature Type	Exp Mult.	Upg. Mult.	Full R10 Exp	Max % per Battle	R11 Exp	Comment
+-1	1.0	0.75	17500	50	12250	Level 1
+-2	1.0	0.75	35000	45	21000	Level 2
+-3	1.0	0.75	52500	40	26250	Level 3
+-4	1.0	0.75	70000	35	28000	Level 4
+-5	1.0	0.75	87500	30	26250	Level 5
+-6	1.0	0.75	105000	25	21000	Level 6
+-7	1.0	0.75	122500	20	12250	Level 7
+56	0.5	0.75	17500	50	12250	Skeleton
+57	0.5	0.75	17500	50	12250	Skeleton Warrior
+132	1.0	0.75	147000	20	14700	Azure Dragon
+133	1.0	0.75	147000	20	14700	Crystal Dragon
+134	1.0	0.75	147000	20	14700	Faerie Dragon
+135	1.0	0.75	147000	20	14700	Rust Dragon
+150	1.0	0.75	147000	20	14700	Supreme Archangel
+151	1.0	0.75	147000	20	14700	Diamond Dragon
+152	1.0	0.75	147000	20	14700	Lord of Thunder
+153	1.0	0.75	147000	20	14700	Antichrist
+154	1.0	0.75	147000	20	14700	Blood Dragon
+155	1.0	0.75	147000	20	14700	Darkness Dragon
+156	1.0	0.75	147000	20	14700	Ghost Behemoth
+157	1.0	0.75	147000	20	14700	Hell Hydra
+158	1.0	0.75	147000	20	14700	Sacred Phoenix
+160	1.0	0.75	147000	20	14700	Emissary of War
+161	1.0	0.75	147000	20	14700	Emissary of Peace
+162	1.0	0.75	147000	20	14700	Emissary of Mana
+163	1.0	0.75	147000	20	14700	Emissary of Lore
+196	1.0	0.75	147000	20	14700	Dracolich
+202	1.0	0.75	147000	20	14700	Seraph
+207	1.0	0.75	147000	20	14700	Pure Diamond Dragon
+212	1.0	0.75	147000	20	14700	Guard of Zeus
+219	1.0	0.75	147000	20	14700	Antichrists
+224	1.0	0.75	147000	20	14700	Red Bones Dragon
+231	1.0	0.75	147000	20	14700	Chasm Dragon
+238	1.0	0.75	147000	20	14700	Spectral Behemoth
+245	1.0	0.75	147000	20	14700	Nightmare Hydra
+252	1.0	0.75	147000	20	14700	Divine Phoenix
+253	1.0	0.75	147000	20	14700	Tiamat
+254	1.0	0.75	147000	20	14700	Necross Dragon
+258	1.0	0.75	147000	20	14700	Primal Faerie Dragon
+339	1.0	0.75	147000	20	14700	Sulfide Dragon
+341	1.0	0.75	122500	20	12250	Baby Green Dragon
+342	1.0	0.75	122500	20	12250	Baby Red Dragon
+343	1.0	0.75	147000	20	14700	Baby Faerie Dragon
+344	1.0	0.75	147000	20	14700	Baby Rust Dragon
+345	1.0	0.75	147000	20	14700	Baby Azure Dragon
+346	0.5	0.75	164500	20	14700	Fire Dragon
+347	0.5	0.75	164500	20	14700	Ice Dragon
+377	1.0	0.75	147000	20	14700	Nichnyi Viy (X260, 8th level)
+382	1.0	0.75	147000	20	14700	Kupala rider 382 (X260, 8th level)
+387	1.0	0.75	147000	20	14700	Kupala rider 387 (X260, 8th level)
+388	1.0	0.75	147000	20	14700	Kupala rider 388 (X260, 8th level)
+389	1.0	0.75	147000	20	14700	Kupala rider 389 (X260, 8th level)
+390	1.0	0.75	147000	20	14700	Kupala rider 390 (X260, 8th level)
+391	1.0	0.75	147000	20	14700	Kupala rider 391 (X260, 8th level)
+392	1.0	0.75	147000	20	14700	Kupala rider 392 (X260, 8th level)
+393	1.0	0.75	147000	20	14700	Kupala rider 393 (X260, 8th level)
+394	1.0	0.75	147000	20	14700	Kupala rider 394 (X260, 8th level)
+395	1.0	0.75	147000	20	14700	Kupala rider 395 (X260, 8th level)
+396	1.0	0.75	147000	20	14700	Kupala rider 396 (X260, 8th level)
+397	1.0	0.75	147000	20	14700	Kupala rider 397 (X260, 8th level)
+398	1.0	0.75	147000	20	14700	Kupala rider 398 (X260, 8th level)
+399	1.0	0.75	147000	20	14700	Kupala rider 399 (X260, 8th level)
+400	1.0	0.75	147000	20	14700	Kupala rider 400 (X260, 8th level)
+401	1.0	0.75	147000	20	14700	Kupala rider 401 (X260, 8th level)
