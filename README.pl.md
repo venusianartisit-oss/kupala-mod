@@ -20,7 +20,7 @@ Noc Kupały to najbardziej magiczna noc w roku: kwitnie paproć, czarownice zlat
 
 - **Nowe miasto** — własny ekran miasta, budynki i umocnienia, które rosną razem z nim
 - **Ponad 20 nowych stworzeń** — z własną grafiką w bitwie
-- **Dowódca (Dżura)** — okna, artefakty i biografie
+- **Dowódca (Dżura)** — komunikaty, umiejętności i biografie po ukraińsku
 - **Własni bohaterowie** — figurki na mapie przygód i portrety
 - **Języki gry:** ukraiński, angielski, polski
 - **Instalator i Kupala.exe** — instalacja, sprawdzanie i czyste usuwanie moda

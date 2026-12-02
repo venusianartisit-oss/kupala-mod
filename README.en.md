@@ -20,7 +20,7 @@ Kupala Night is the most magical night of the year in Ukrainian tradition: the f
 
 - **A new town** — its own town screen, buildings and fortifications that grow with it
 - **20+ new creatures** — with their own battle sprites
-- **Commander (Dzhura)** — windows, artifacts and biographies
+- **Commander (Dzhura)** — messages, abilities and biographies in Ukrainian
 - **Own heroes** — adventure map figures and portraits
 - **Game languages:** Ukrainian, English, Polish
 - **Installer and Kupala.exe** — install, verify and cleanly remove the mod
