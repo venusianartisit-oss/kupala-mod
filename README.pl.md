@@ -10,7 +10,7 @@
 
 **Kupala** to nowe miasto do Heroes of Might and Magic III, zbudowane z ukraińskich baśni i wierzeń: mawki i południce, wilkołaki i Wij, uczniowie baśniowych bohaterów i żmije we wzory haftu. Działa na **HoMM 3 ERA 2.175**.
 
-> ℹ️ Wersja 1.0.4 to kandydat do wydania, właśnie przechodzi testy w grze.
+> ℹ️ Wersja 1.0.4 została sprawdzona w grze: koszt Nocnego Wija, komunikaty dowódcy i biografie bohaterów są poprawne.
 
 **Spis treści:** [O modzie](#about) · [Miasto](#town) · [Stworzenia](#creatures) · [Bohaterowie](#heroes) · [Grafika](#art) · [Instalacja](#install) · [Pytania](#faq) · [Dla twórców](#dev) · [Podziękowania](#credits)
 

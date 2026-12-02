@@ -48,7 +48,7 @@ T = {
        ('Знайшли помилку?', 'Напишіть у [Issues](%s/issues): що сталося, версія мода, скриншот.' % REPO)],
   dev='Тексти гри, вихідний код установника, Kupala.exe і збирача — у цьому репозиторії. Як зібрати самому: [docs/BUILD.md](docs/BUILD.md). Зміни між версіями: [CHANGELOG.md](CHANGELOG.md).',
   credits='**HoMM 3 ERA** — Berserker і спільнота ERA · **In the Wake of Gods** — WoG Team · **Heroes of Might and Magic III** — New World Computing / 3DO, права на гру — Ubisoft. Мод некомерційний і не пов\'язаний з правовласниками гри.',
-  status='Версія 1.0.4 — кандидат: зараз проходить перевірку в грі.'),
+  status='Версія 1.0.4 перевірена в грі: ціна «Нічного Вія», вікна Джури, біографії героїв — українською і правильно.'),
  'en': dict(
   tagline='A Ukrainian town for Heroes of Might and Magic III',
   download='⬇ Download',
@@ -77,7 +77,7 @@ T = {
        ('Found a bug?', 'Open an [issue](%s/issues): what happened, mod version, a screenshot.' % REPO)],
   dev='Game texts and the source code of the installer, Kupala.exe and the bundler are in this repository. How to build: [docs/BUILD.md](docs/BUILD.md). Changes: [CHANGELOG.md](CHANGELOG.md).',
   credits='**HoMM 3 ERA** — Berserker and the ERA community · **In the Wake of Gods** — WoG Team · **Heroes of Might and Magic III** — New World Computing / 3DO, rights owned by Ubisoft. Non-commercial fan mod, not affiliated with the rights holders.',
-  status='Version 1.0.4 is a release candidate and is being tested in-game now.'),
+  status='Version 1.0.4 has been tested in-game: Night Viy cost, commander messages and hero biographies are correct.'),
  'pl': dict(
   tagline='Ukraińskie miasto do Heroes of Might and Magic III',
   download='⬇ Pobierz',
@@ -106,7 +106,7 @@ T = {
        ('Znalazłeś błąd?', 'Napisz w [Issues](%s/issues): co się stało, wersja moda, zrzut ekranu.' % REPO)],
   dev='Teksty gry i kod źródłowy instalatora, Kupala.exe i bundlera są w tym repozytorium. Jak zbudować: [docs/BUILD.md](docs/BUILD.md). Zmiany: [CHANGELOG.md](CHANGELOG.md).',
   credits='**HoMM 3 ERA** — Berserker i społeczność ERA · **In the Wake of Gods** — WoG Team · **Heroes of Might and Magic III** — New World Computing / 3DO, prawa do gry — Ubisoft. Niekomercyjny mod fanowski, niezwiązany z właścicielami praw.',
-  status='Wersja 1.0.4 to kandydat do wydania, właśnie przechodzi testy w grze.'),
+  status='Wersja 1.0.4 została sprawdzona w grze: koszt Nocnego Wija, komunikaty dowódcy i biografie bohaterów są poprawne.'),
  'ru': dict(
   tagline='Украинский город для Heroes of Might and Magic III',
   download='⬇ Скачать',
@@ -135,7 +135,7 @@ T = {
        ('Нашли ошибку?', 'Напишите в [Issues](%s/issues): что случилось, версия мода, скриншот.' % REPO)],
   dev='Тексты игры и исходный код установщика, Kupala.exe и сборщика — в этом репозитории. Как собрать: [docs/BUILD.md](docs/BUILD.md). Изменения: [CHANGELOG.md](CHANGELOG.md).',
   credits='**HoMM 3 ERA** — Berserker и сообщество ERA · **In the Wake of Gods** — WoG Team · **Heroes of Might and Magic III** — New World Computing / 3DO, права на игру — Ubisoft. Некоммерческий фанатский мод, не связан с правообладателями.',
-  status='Версия 1.0.4 — кандидат, сейчас проходит проверку в игре.'),
+  status='Версия 1.0.4 проверена в игре: цена «Ночного Вия», сообщения командира и биографии героев — правильные.'),
 }
 
 BADGES = ('<a href="{r}/releases/latest"><img src="https://img.shields.io/badge/version-1.0.4-c8963e?style=for-the-badge" alt="version"></a> '

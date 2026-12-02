@@ -10,7 +10,7 @@
 
 **Kupala** is a new town for Heroes of Might and Magic III, built from Ukrainian fairy tales and folklore: mavkas and noon wraiths, werewolves and Viy, pupils of fairy-tale heroes and serpents with embroidery patterns. It runs on **HoMM 3 ERA 2.175**.
 
-> ℹ️ Version 1.0.4 is a release candidate and is being tested in-game now.
+> ℹ️ Version 1.0.4 has been tested in-game: Night Viy cost, commander messages and hero biographies are correct.
 
 **Contents:** [About](#about) · [Town](#town) · [Creatures](#creatures) · [Heroes](#heroes) · [Art](#art) · [Installation](#install) · [FAQ](#faq) · [For developers](#dev) · [Credits](#credits)
 
