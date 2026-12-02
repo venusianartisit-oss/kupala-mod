@@ -35,7 +35,7 @@ T = {
   town_cap='Місто Купала вночі', growth_cap='Укріплення ростуть: від городища до замку', bld_cap='Будівлі міста',
   cr_intro='Усі істоти намальовані заново й мають власні бойові спрайти.',
   heroes_cap='Герої на мапі пригод і їхні портрети',
-  art_cap='Концепт-арт змиїв, з якого почалися бойові спрайти',
+  art_cap='Концепт-арт змиїв',
   need='Що потрібно', need_items=['**Heroes of Might and Magic III** (Complete / Shadow of Death) — своя копія гри, тут її немає', '**HoMM 3 ERA 2.175**, встановлена поверх гри', 'Windows 7–11'],
   steps=['Завантажте `Kupala_1.0.4_Setup.exe` з розділу [Releases](%s/releases/latest).' % REPO,
          'Закрийте гру і HD_Launcher, запустіть установник.',
@@ -64,7 +64,7 @@ T = {
   town_cap='The town of Kupala at night', growth_cap='Fortifications grow: from hillfort to castle', bld_cap='Town buildings',
   cr_intro='Every creature is drawn from scratch and has its own battle sprite.',
   heroes_cap='Heroes on the adventure map and their portraits',
-  art_cap='Serpent concept art that the battle sprites started from',
+  art_cap='Serpent concept art',
   need='Requirements', need_items=['**Heroes of Might and Magic III** (Complete / Shadow of Death) — your own copy, it is not included', '**HoMM 3 ERA 2.175** installed on top of the game', 'Windows 7–11'],
   steps=['Download `Kupala_1.0.4_Setup.exe` from [Releases](%s/releases/latest).' % REPO,
          'Close the game and HD_Launcher, run the installer.',
@@ -93,7 +93,7 @@ T = {
   town_cap='Miasto Kupala nocą', growth_cap='Umocnienia rosną: od grodziska do zamku', bld_cap='Budynki miasta',
   cr_intro='Każde stworzenie jest narysowane od nowa i ma własny sprite bitewny.',
   heroes_cap='Bohaterowie na mapie przygód i ich portrety',
-  art_cap='Szkice koncepcyjne żmijów, od których zaczęły się sprite\'y bitewne',
+  art_cap='Szkice koncepcyjne żmijów',
   need='Wymagania', need_items=['**Heroes of Might and Magic III** (Complete / Shadow of Death) — własna kopia gry, nie ma jej tutaj', '**HoMM 3 ERA 2.175** zainstalowana na grze', 'Windows 7–11'],
   steps=['Pobierz `Kupala_1.0.4_Setup.exe` z [Releases](%s/releases/latest).' % REPO,
          'Zamknij grę i HD_Launcher, uruchom instalator.',
@@ -122,7 +122,7 @@ T = {
   town_cap='Город Купала ночью', growth_cap='Укрепления растут: от городища до замка', bld_cap='Постройки города',
   cr_intro='Все существа нарисованы заново и имеют свои боевые спрайты.',
   heroes_cap='Герои на карте приключений и их портреты',
-  art_cap='Концепт-арт змеев, с которого начались боевые спрайты',
+  art_cap='Концепт-арт змеев',
   need='Что нужно', need_items=['**Heroes of Might and Magic III** (Complete / Shadow of Death) — своя копия игры, здесь её нет', '**HoMM 3 ERA 2.175**, установленная поверх игры', 'Windows 7–11'],
   steps=['Скачайте `Kupala_1.0.4_Setup.exe` из [Releases](%s/releases/latest).' % REPO,
          'Закройте игру и HD_Launcher, запустите установщик.',
@@ -183,7 +183,7 @@ def build(lang):
     L.append('\n'.join(rows) + '\n')
 
     L.append('<h2 id="heroes">🛡️ %s</h2>\n' % t['s_heroes'])
-    L.append('<p align="center"><img src="docs/img/heroes.png" alt="%s" width="80%%"><br><sub>%s</sub></p>\n' % (t['heroes_cap'], t['heroes_cap']))
+    L.append('<p align="center"><img src="docs/img/heroes.png" alt="%s" width="60%%"><br><sub>%s</sub></p>\n' % (t['heroes_cap'], t['heroes_cap']))
 
     L.append('<h2 id="art">🎨 %s</h2>\n' % t['s_art'])
     L.append('<p align="center"><img src="docs/img/art_serpent_blue.jpg" width="32%"> <img src="docs/img/art_serpent_red.jpg" width="32%"> <img src="docs/img/art_serpent_cherry.jpg" width="32%"><br><sub>' + t['art_cap'] + '</sub></p>\n')

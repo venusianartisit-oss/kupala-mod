@@ -56,11 +56,11 @@
 
 <h2 id="heroes">🛡️ Герої</h2>
 
-<p align="center"><img src="docs/img/heroes.png" alt="Герої на мапі пригод і їхні портрети" width="80%"><br><sub>Герої на мапі пригод і їхні портрети</sub></p>
+<p align="center"><img src="docs/img/heroes.png" alt="Герої на мапі пригод і їхні портрети" width="60%"><br><sub>Герої на мапі пригод і їхні портрети</sub></p>
 
 <h2 id="art">🎨 Арт</h2>
 
-<p align="center"><img src="docs/img/art_serpent_blue.jpg" width="32%"> <img src="docs/img/art_serpent_red.jpg" width="32%"> <img src="docs/img/art_serpent_cherry.jpg" width="32%"><br><sub>Концепт-арт змиїв, з якого почалися бойові спрайти</sub></p>
+<p align="center"><img src="docs/img/art_serpent_blue.jpg" width="32%"> <img src="docs/img/art_serpent_red.jpg" width="32%"> <img src="docs/img/art_serpent_cherry.jpg" width="32%"><br><sub>Концепт-арт змиїв</sub></p>
 
 <h2 id="install">📦 Встановлення</h2>
 

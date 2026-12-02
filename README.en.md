@@ -56,11 +56,11 @@ Every creature is drawn from scratch and has its own battle sprite.
 
 <h2 id="heroes">🛡️ Heroes</h2>
 
-<p align="center"><img src="docs/img/heroes.png" alt="Heroes on the adventure map and their portraits" width="80%"><br><sub>Heroes on the adventure map and their portraits</sub></p>
+<p align="center"><img src="docs/img/heroes.png" alt="Heroes on the adventure map and their portraits" width="60%"><br><sub>Heroes on the adventure map and their portraits</sub></p>
 
 <h2 id="art">🎨 Art</h2>
 
-<p align="center"><img src="docs/img/art_serpent_blue.jpg" width="32%"> <img src="docs/img/art_serpent_red.jpg" width="32%"> <img src="docs/img/art_serpent_cherry.jpg" width="32%"><br><sub>Serpent concept art that the battle sprites started from</sub></p>
+<p align="center"><img src="docs/img/art_serpent_blue.jpg" width="32%"> <img src="docs/img/art_serpent_red.jpg" width="32%"> <img src="docs/img/art_serpent_cherry.jpg" width="32%"><br><sub>Serpent concept art</sub></p>
 
 <h2 id="install">📦 Installation</h2>
 

@@ -56,11 +56,11 @@
 
 <h2 id="heroes">🛡️ Герои</h2>
 
-<p align="center"><img src="docs/img/heroes.png" alt="Герои на карте приключений и их портреты" width="80%"><br><sub>Герои на карте приключений и их портреты</sub></p>
+<p align="center"><img src="docs/img/heroes.png" alt="Герои на карте приключений и их портреты" width="60%"><br><sub>Герои на карте приключений и их портреты</sub></p>
 
 <h2 id="art">🎨 Арт</h2>
 
-<p align="center"><img src="docs/img/art_serpent_blue.jpg" width="32%"> <img src="docs/img/art_serpent_red.jpg" width="32%"> <img src="docs/img/art_serpent_cherry.jpg" width="32%"><br><sub>Концепт-арт змеев, с которого начались боевые спрайты</sub></p>
+<p align="center"><img src="docs/img/art_serpent_blue.jpg" width="32%"> <img src="docs/img/art_serpent_red.jpg" width="32%"> <img src="docs/img/art_serpent_cherry.jpg" width="32%"><br><sub>Концепт-арт змеев</sub></p>
 
 <h2 id="install">📦 Установка</h2>
 

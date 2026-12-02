@@ -56,11 +56,11 @@ Każde stworzenie jest narysowane od nowa i ma własny sprite bitewny.
 
 <h2 id="heroes">🛡️ Bohaterowie</h2>
 
-<p align="center"><img src="docs/img/heroes.png" alt="Bohaterowie na mapie przygód i ich portrety" width="80%"><br><sub>Bohaterowie na mapie przygód i ich portrety</sub></p>
+<p align="center"><img src="docs/img/heroes.png" alt="Bohaterowie na mapie przygód i ich portrety" width="60%"><br><sub>Bohaterowie na mapie przygód i ich portrety</sub></p>
 
 <h2 id="art">🎨 Grafika</h2>
 
-<p align="center"><img src="docs/img/art_serpent_blue.jpg" width="32%"> <img src="docs/img/art_serpent_red.jpg" width="32%"> <img src="docs/img/art_serpent_cherry.jpg" width="32%"><br><sub>Szkice koncepcyjne żmijów, od których zaczęły się sprite'y bitewne</sub></p>
+<p align="center"><img src="docs/img/art_serpent_blue.jpg" width="32%"> <img src="docs/img/art_serpent_red.jpg" width="32%"> <img src="docs/img/art_serpent_cherry.jpg" width="32%"><br><sub>Szkice koncepcyjne żmijów</sub></p>
 
 <h2 id="install">📦 Instalacja</h2>
 
